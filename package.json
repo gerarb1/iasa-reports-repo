@@ -1,0 +1,21 @@
+{
+  "name": "instituto-api",
+  "version": "1.0.0",
+  "description": "API para la Plataforma de Gestión de Investigación Científica",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev src/index.ts",
+    "deploy": "wrangler deploy --minify src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "aws4fetch": "^1.0.20",
+    "hono": "^4.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240815.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^3.70.0"
+  }
+}

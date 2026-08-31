@@ -1,0 +1,21 @@
+name = "instituto-api"
+main = "src/index.ts"
+compatibility_date = "2024-08-31"
+compatibility_flags = [ "nodejs_compat" ]
+
+# Variables públicas o no sensibles
+[vars]
+SUPABASE_URL = "https://tu-proyecto.supabase.co"
+R2_BUCKET_NAME = "trabajos-instituto-dev"
+
+# ⚠️ ¡ATENCIÓN! Las variables secretas NO deben ir aquí para no subirlas a Git.
+# Usa un archivo llamado `.dev.vars` (ya está ignorado en git) para tus secretos locales.
+# Ejemplo de lo que debería ir en tu archivo .dev.vars local:
+# SUPABASE_SERVICE_ROLE_KEY = "tu-service-role-key-real"
+# R2_ACCOUNT_ID = "tu-account-id-real"
+# R2_ACCESS_KEY_ID = "tu-access-key-id-real"
+# R2_SECRET_ACCESS_KEY = "tu-secret-access-key-real"
+
+[[r2_buckets]]
+binding = "TRABAJOS_BUCKET"
+bucket_name = "trabajos-instituto-dev"
